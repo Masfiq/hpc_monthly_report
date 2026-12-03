@@ -1,0 +1,31 @@
+:root { color-scheme: light; --ink:#182520; --green:#174832; --muted:#465950; --line:#d9e3dc; --gold:#b88938; }
+* { box-sizing:border-box; }
+body { margin:0; background:#f3f6f3; color:var(--ink); font:16px/1.55 system-ui,sans-serif; }
+main { max-width:70rem; margin:0 auto; padding:clamp(.9rem,3vw,2rem); }
+main.summary { max-width:57rem; }
+header { background:var(--green); color:white; border-top:.35rem solid var(--gold); padding:clamp(1.25rem,4vw,2.5rem); border-radius:.35rem; }
+h1,h2 { font-family:Georgia,serif; line-height:1.2; margin:0 0 .65rem; }
+h1 { font-size:clamp(1.9rem,5vw,3.25rem); }
+h2 { font-size:1.5rem; }
+header p, .cards dd, .cards dt { margin:0; }
+header p+p { margin-top:.4rem; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap:.75rem; margin:1rem 0; }
+.cards div, section { padding:1rem 1.2rem; background:white; border:1px solid var(--line); border-radius:.35rem; }
+.cards dt { color:var(--muted); }
+.cards dd { font-weight:700; color:var(--green); font-size:1.6rem; }
+section { margin:1rem 0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr)); gap:1rem; }
+.grid section { margin:0; }
+p,ul { margin:.5rem 0; }
+.note { color:var(--muted); }
+.notice { border-left:.25rem solid var(--gold); padding:.45rem .75rem; background:#fcf7ea; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th,td { padding:.48rem .55rem; border-bottom:1px solid var(--line); text-align:left; overflow-wrap:anywhere; }
+thead { background:#eef4ef; }
+.num { text-align:right; white-space:nowrap; }
+meter { width:100%; min-width:3rem; accent-color:var(--green); }
+.bar { width:32%; }
+nav { display:flex; flex-wrap:wrap; gap:.5rem 1rem; padding:.6rem 0 0; }
+a { color:var(--green); text-underline-offset:.15em; }
+@media(max-width:36rem) { th,td { padding:.34rem; } .bar { width:24%; } }
+@media print { body { background:white; } header { color:var(--ink); background:white; } nav { display:none; } tr { break-inside:avoid; } }
